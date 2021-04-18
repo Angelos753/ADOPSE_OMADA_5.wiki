@@ -9,3 +9,6 @@ Welcome to the **ADOPSE_OMADA_5** wiki!
 **Mockups**
 * [UX-UI Wireframes](https://github.com/Angelos753/ADOPSE_OMADA_5/tree/main/ux-ui%20wireframes) 
  > with [video analysis](https://www.youtube.com/watch?v=UbVOK4y6TA4)
+
+**DataSet**
+* [ER Diagram](https://github.com/Angelos753/ADOPSE_OMADA_5/blob/main/er.png)
