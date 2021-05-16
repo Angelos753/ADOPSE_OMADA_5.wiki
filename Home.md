@@ -24,4 +24,4 @@ Welcome to the **ADOPSE_OMADA_5** wiki!
 * Use of [Lucene.NET](https://github.com/Angelos753/ADOPSE_OMADA_5/blob/main/AdopseAddsTeam5/AdopseAddsTeam5/GUI/Main%20Form/LuceneSearch.cs) search engine library.
 * Use of [Google Maps](https://github.com/Angelos753/ADOPSE_OMADA_5/blob/9abc8b0dd438267045754acf6147dde9be9ffad0/AdopseAddsTeam5/AdopseAddsTeam5/GUI/Main%20Form/ForImages.cs#L48) static image API
 * Use of user.iee.ihu.gr as [sftp client](https://github.com/Angelos753/ADOPSE_OMADA_5/blob/9abc8b0dd438267045754acf6147dde9be9ffad0/AdopseAddsTeam5/AdopseAddsTeam5/GUI/Main%20Form/ForImages.cs#L73) for image upload
-* [User Testing Videos with 5 participants](https://www.youtube.com/watch?v=qGoWtYso3uE&list=PLSFs22Kg-w35GhdNhlgK3euMuud7AYOJY&ab_channel=V.Kokkinos)
+* User Testing [Videos](https://www.youtube.com/watch?v=qGoWtYso3uE&list=PLSFs22Kg-w35GhdNhlgK3euMuud7AYOJY&ab_channel=V.Kokkinos) with 5 participants
