@@ -17,3 +17,7 @@ Welcome to the **ADOPSE_OMADA_5** wiki!
 
 **DataSet**
 * [ER Diagram](https://github.com/Angelos753/ADOPSE_OMADA_5/blob/main/SQL/er_diagram/186540268_299272688477066_3336124437353900213_n.jpg)
+
+**Highlights**
+* Use of [Lucene.NET](https://github.com/Angelos753/ADOPSE_OMADA_5/blob/main/AdopseAddsTeam5/AdopseAddsTeam5/GUI/Main%20Form/LuceneSearch.cs) search engine library.
+* Use of [Google Maps](https://github.com/Angelos753/ADOPSE_OMADA_5/blob/9abc8b0dd438267045754acf6147dde9be9ffad0/AdopseAddsTeam5/AdopseAddsTeam5/GUI/Main%20Form/ForImages.cs#L48) static image API
