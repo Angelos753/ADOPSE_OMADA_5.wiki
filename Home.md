@@ -16,4 +16,4 @@ Welcome to the **ADOPSE_OMADA_5** wiki!
 * [High fidelity prototype](https://xd.adobe.com/view/92037e1d-f13e-41a4-9689-1b79c86ab312-c750/?fullscreen&hints=off)
 
 **DataSet**
-* [ER Diagram](https://github.com/Angelos753/ADOPSE_OMADA_5/blob/main/er.png)
+* [ER Diagram](https://github.com/Angelos753/ADOPSE_OMADA_5/blob/main/SQL/er_diagram/186540268_299272688477066_3336124437353900213_n.jpg)
